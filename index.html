@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrianirina Vatosoa – Étudiante en informatique, réseaux</title>
+<meta name="description" content="Portfolio d'Andrianirina Vatosoa, étudiante en L2 informatique spécialisée en administration réseaux. Projets en code, réseaux et design Figma.">
+<meta property="og:title" content="Andrianirina Vatosoa – Portfolio">
+<meta property="og:description" content="Étudiante L2 en informatique : administration réseaux, développement et design.">
+<meta name="theme-color" content="#1b0f33">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b0f33;
+  --plum:#2e1a52;
+  --veil:#44307a;
+  --rose:#f08a9b;
+  --skin:#f6e3d8;
+  --mist:#c9bde6;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--ink);color:var(--skin);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+
+/* barre de navigation */
+header.top{position:sticky;top:0;z-index:10;background:rgba(27,15,51,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,189,230,.14)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header.top strong{font:600 1.05rem var(--display)}
+nav{display:flex;gap:1.4rem}
+nav a{text-decoration:none;color:var(--mist);font-weight:500;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--skin);border-color:var(--rose)}
+
+/* hero : la photo horizontale */
+.hero{position:relative;min-height:min(80vh,680px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 70% 90% at 85% 15%,var(--veil) 0%,rgba(68,48,122,0) 70%),linear-gradient(to bottom,var(--plum),var(--ink))}
+.hero::before{content:"";position:absolute;right:-8vw;top:12%;width:min(42vw,420px);aspect-ratio:1;border-radius:50%;border:2px solid rgba(240,138,155,.55);z-index:-1;animation:settle 1.6s ease-out both}
+.hero .wrap{padding-block:6rem 4rem}
+.hero h1{font:800 clamp(2.6rem,8.5vw,6.5rem)/.95 var(--display);letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero p{margin-top:1.3rem;max-width:34rem;font-size:1.2rem;color:var(--skin)}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.8rem 1.4rem;border-radius:999px;border:2px solid var(--rose);transition:background .2s,color .2s}
+.btn.fill{background:var(--rose);color:var(--ink)}
+.btn.fill:hover{background:var(--skin);border-color:var(--skin)}
+.btn.line:hover{background:rgba(240,138,155,.16)}
+@keyframes settle{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
+
+/* sections */
+section{padding-block:clamp(3.5rem,9vw,6.5rem)}
+h2{font:800 clamp(1.9rem,4.5vw,3rem)/1.05 var(--display);letter-spacing:-.02em;margin-bottom:2rem}
+.split{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(1.5rem,5vw,4.5rem)}
+.split h2{margin-bottom:0}
+.about p+p{margin-top:1.1rem}
+.about p{max-width:60ch}
+
+/* compétences : colonnes typographiques */
+.skills{background:var(--plum)}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2.4rem 3rem}
+.skillgrid h3{font:600 1.25rem var(--display);color:var(--rose);margin-bottom:.7rem}
+.skillgrid ul{list-style:none}
+.skillgrid li{padding:.45rem 0;border-top:1px solid rgba(201,189,230,.2)}
+.skillgrid li:last-child{border-bottom:1px solid rgba(201,189,230,.2)}
+
+/* projets : lignes, pas de cartes */
+.projects ol{list-style:none;border-top:1px solid rgba(201,189,230,.28)}
+.projects li{display:grid;grid-template-columns:1.2fr 1.6fr auto;gap:1rem 2rem;align-items:baseline;padding:1.5rem 0;border-bottom:1px solid rgba(201,189,230,.28)}
+.projects h3{font:600 1.35rem var(--display)}
+.projects p{color:var(--mist)}
+.projects .tag{font-size:.9rem;color:var(--rose);font-weight:500}
+.projects a.lnk{font-weight:600;color:var(--skin);text-decoration-color:var(--rose);text-underline-offset:5px;text-decoration-thickness:2px}
+.projects a.lnk:hover{color:var(--rose)}
+.note{margin-top:1.4rem;color:var(--mist);font-size:.95rem}
+
+/* contact */
+.contact{background:var(--skin);color:var(--ink)}
+.contact h2{margin-bottom:1rem}
+.contact p{max-width:48ch;margin-bottom:2rem}
+.contact .btn{border-color:var(--ink);color:var(--ink)}
+.contact .btn.fill{background:var(--ink);color:var(--skin)}
+.contact .btn.fill:hover{background:var(--veil);border-color:var(--veil)}
+.contact .btn.line:hover{background:rgba(27,15,51,.08)}
+.contact dl{margin-top:2.5rem;display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.5rem}
+.contact dt{font-weight:600}
+footer{padding:1.6rem 0;color:var(--mist);font-size:.9rem;text-align:center}
+
+@media (max-width:760px){
+  nav{gap:1rem}
+  .split{grid-template-columns:1fr}
+  .split h2{margin-bottom:1.2rem}
+  .projects li{grid-template-columns:1fr;gap:.4rem}
+  header.top strong{display:none}
+  header.top .wrap{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero::before{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <strong>Vatosoa A.</strong>
+    <nav aria-label="Navigation principale">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1><span>Andrianirina</span><span>Vatosoa</span></h1>
+      <p>Étudiante en L2 informatique. Je me spécialise en administration réseaux, j'aime coder et dessiner des interfaces sur Figma.</p>
+      <div class="cta">
+        <a class="btn fill" href="#projets">Voir mes projets</a>
+        <a class="btn line" href="#contact">Me contacter</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="apropos" class="about">
+    <div class="wrap split">
+      <h2>À propos</h2>
+      <div>
+        <p>Je suis étudiante en deuxième année de licence en informatique. Mon domaine principal est l'administration des réseaux : configurer, relier et sécuriser les machines et les services qui font fonctionner une organisation.</p>
+        <p>À côté, j'aime écrire du code et créer des visuels. Je programme en C, C#, Java et PHP, je construis des pages web en HTML et CSS, et je dessine des maquettes et des images sur Figma.</p>
+        <p>Ce portfolio rassemble les projets que je partage au fil de mon parcours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences" class="skills">
+    <div class="wrap">
+      <h2>Compétences</h2>
+      <div class="skillgrid">
+        <div>
+          <h3>Réseaux et systèmes</h3>
+          <ul>
+            <li>Administration réseaux</li>
+            <li>Linux</li>
+            <li>Notions de réseaux</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Développement</h3>
+          <ul>
+            <li>C</li>
+            <li>C#</li>
+            <li>Java</li>
+            <li>PHP</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Web et bases de données</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Design</h3>
+          <ul>
+            <li>Figma</li>
+            <li>Création d'images</li>
+            <li>Maquettes d'interface</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets" class="projects">
+    <div class="wrap">
+      <h2>Projets</h2>
+      <ol>
+        <!-- Remplace chaque bloc <li> par un de tes vrais projets. Copie-colle un <li> pour en ajouter. -->
+        <li>
+          <div>
+            <h3>Projet réseau</h3>
+            <span class="tag">Réseaux, Linux</span>
+          </div>
+          <p>Décris ici ce que tu as mis en place : topologie, services configurés, outils utilisés.</p>
+          <a class="lnk" href="#contact">Voir le détail</a>
+        </li>
+        <li>
+          <div>
+            <h3>Application de gestion</h3>
+            <span class="tag">PHP, MySQL</span>
+          </div>
+          <p>Décris ici le but du projet, ce qu'il permet de faire et ta part dans sa réalisation.</p>
+          <a class="lnk" href="#contact">Voir le détail</a>
+        </li>
+        <li>
+          <div>
+            <h3>Maquette d'interface</h3>
+            <span class="tag">Figma</span>
+          </div>
+          <p>Décris ici le design réalisé : l'objectif, le public visé et les écrans créés.</p>
+          <a class="lnk" href="#contact">Voir le détail</a>
+        </li>
+      </ol>
+      <p class="note">D'autres projets arrivent bientôt.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Travaillons ensemble</h2>
+      <p>Un stage, un projet ou une question ? Écris-moi, je réponds avec plaisir.</p>
+      <div class="cta">
+        <a class="btn fill" href="mailto:vatosoaandrianirina97@gmail.com">Envoyer un e-mail</a>
+        <a class="btn line" href="https://wa.me/261326497701" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </div>
+      <dl>
+        <dt>E-mail</dt><dd><a href="mailto:vatosoaandrianirina97@gmail.com">vatosoaandrianirina97@gmail.com</a></dd>
+        <dt>WhatsApp</dt><dd><a href="https://wa.me/261326497701" target="_blank" rel="noopener">032 64 977 01</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Andrianirina Vatosoa</footer>
+
+</body>
+</html>
